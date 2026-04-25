@@ -1,0 +1,6 @@
+Flask
+flask-cors
+scapy
+joblib
+xgboost
+numpy
